@@ -10,3 +10,13 @@
 # Summary的种类（按文档数量分）
 1. 单文档summary
 2. 多文档summary
+
+经典方法
+1. TextRank
+TextRank 基于Graph的文档句子权重summary 方法。每个顶点是一个句子，初始每个顶点的权重为1。有相同词的句子是相邻的，边的权重根据tf*idf计算。
+
+
+
+
+
+***
