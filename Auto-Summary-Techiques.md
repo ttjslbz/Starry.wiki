@@ -15,3 +15,5 @@
 1. TextRank
 TextRank 基于Graph的文档句子权重summary 方法。每个顶点是一个句子，初始每个顶点的权重为1。有相同词的句子是相邻的，边的权重根据tf*idf计算。
 
+![](https://github.com/ttjslbz/Starry/blob/master/NLP/autoSummary/summary_formula.PNG)
+
